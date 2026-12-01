@@ -562,7 +562,7 @@ a { color: inherit; }
 
 /* ---------- лента: без обрыва ---------- */
 .ribbon-track { display: flex; width: max-content; }
-.ribbon-track span { display: block; padding-right: 2em; }
+.ribbon-track span { display: block; }
 
 /* ---------- чеклист: строки ровно по линиям ---------- */
 .checklist { line-height: 34px; background-size: 100% 34px; padding: 12px 24px; }
