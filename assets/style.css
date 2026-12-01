@@ -264,18 +264,6 @@ a { color: inherit; }
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
-.hero-photo figcaption {
-  position: absolute;
-  z-index: 2;
-  left: 16px;
-  bottom: 16px;
-  background: rgba(251, 247, 242, .92);
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 12.5px;
-  color: var(--muted);
-  backdrop-filter: blur(6px);
-}
 
 /* ---------- Полоса фактов ---------- */
 .strip { background: var(--ink); color: #EDE4DA; padding: 26px 0; }
