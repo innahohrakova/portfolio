@@ -259,7 +259,7 @@ a { color: inherit; }
   position: relative;
   z-index: 1;
   width: 100%;
-  aspect-ratio: 4 / 3.35;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
