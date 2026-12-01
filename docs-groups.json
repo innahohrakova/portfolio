@@ -1,0 +1,307 @@
+{
+ "teacher": [
+  {
+   "slug": "diplom-pobeditelya-nastavnik-goda-v-shkole-uchitel",
+   "title": "Диплом победителя фестиваля «Наставник года - 2026»",
+   "year": 2026,
+   "note": "Школьный фестиваль педагогического мастерства, Чита, 21 ноября 2026 года."
+  },
+  {
+   "slug": "blagodarnost-za-podgotovku-pobeditelya-uchitel",
+   "title": "Благодарность за подготовку победителя",
+   "year": 2026,
+   "note": "За подготовку ученика к конкурсу: награда адресована учителю."
+  },
+  {
+   "slug": "blagodarnostzamasterstvodlyaoge-uchitel",
+   "title": "Благодарность за мастерство и подготовку к ОГЭ",
+   "year": 2026,
+   "note": "Отмечена работа по подготовке выпускников."
+  },
+  {
+   "slug": "udostovopovyshkvalmenedzhmentpoorganizaciiisoprovozhdeniyutu",
+   "title": "Удостоверение о повышении квалификации: менеджмент в туризме",
+   "year": 2026,
+   "note": "Программа по организации и сопровождению туризма."
+  },
+  {
+   "slug": "blagodarnostzauchastieekspertomvregionalnomprofessionaly-suc",
+   "title": "Сертификат эксперта-наставника чемпионата «Профессионалы»",
+   "year": 2026,
+   "note": "Региональный этап чемпионата по профессиональному мастерству, Забайкальский край, 13 февраля 2026 года."
+  },
+  {
+   "slug": "sertifekspertnastavnikkompetenciyaprepodavanievmladshihklass",
+   "title": "Сертификат эксперта-наставника, компетенция «Преподавание в младших классах»",
+   "year": 2026,
+   "note": "Чемпионат «Профессионалы»: работа в роли эксперта-наставника."
+  },
+  {
+   "slug": "udostovpovyshkvalnovobraztehnologiyaprofessionalitet-uchitel",
+   "title": "Удостоверение о повышении квалификации: технология «Профессионалитет»",
+   "year": 2025,
+   "note": "Программа для педагогов, работающих в системе профессионального образования."
+  },
+  {
+   "slug": "iskrablagpismosodei-stviestudent-goda2025-v-zhyuri-uchitel",
+   "title": "Благодарственное письмо: работа в жюри премии «Студент года - 2025»",
+   "year": 2025,
+   "note": "Молодёжный центр «Искра», член жюри регионального этапа."
+  },
+  {
+   "slug": "blagodarnostzapomoschvorganizaciiforuma-uchitel",
+   "title": "Благодарность за помощь в организации форума",
+   "year": 2025,
+   "note": "Профориентационный форум «Забайкалье - территория развития», управление молодёжной политики края."
+  },
+  {
+   "slug": "blagodarnost-za-nastavnicheskaya-praktika-dlya-nastavnika-go",
+   "title": "Благодарность за наставническую практику",
+   "year": 2025,
+   "note": "Конкурс «Наставник года»: отмечена наставническая работа."
+  }
+ ],
+ "student": [
+  {
+   "slug": "blagodarstvennoepismozasodei-stvieprovedeniyupremiistudentgo",
+   "title": "Благодарственное письмо за помощь в проведении премии «Студент года»",
+   "year": 2025,
+   "note": "Региональная премия, организационная работа."
+  },
+  {
+   "slug": "udostovpovyshkvalrealizaciyaprogrammyorlyatarossii-student",
+   "title": "Удостоверение: программа «Орлята России»",
+   "year": 2025,
+   "note": "Повышение квалификации по программе развития социальной активности младших школьников."
+  },
+  {
+   "slug": "prilozhkdiplomukrasnomuanglii-skii-yazykvosnovnoi-obscheobra",
+   "title": "Приложение к диплому: английский язык в основной школе",
+   "year": 2025,
+   "note": "Программа профессиональной переподготовки, квалификация «Учитель английского языка», 1 июля 2025 года."
+  },
+  {
+   "slug": "prilozhkdiplomukrasnomuanglii-skyazykdlyadetei-doshkolnogovo",
+   "title": "Приложение к диплому: английский язык для дошкольников",
+   "year": 2025,
+   "note": "Вторая программа переподготовки по английскому языку."
+  },
+  {
+   "slug": "prilozheniekdiplomukrasnomufitnestrener-student",
+   "title": "Приложение к диплому: фитнес-тренер",
+   "year": 2025,
+   "note": "Переподготовка по направлению «Фитнес-тренер»."
+  },
+  {
+   "slug": "ocenkikdiplomuosnovnomu-student",
+   "title": "Ведомость оценок к диплому",
+   "year": 2025,
+   "note": "Итоговые оценки по программе «Преподавание в начальных классах»."
+  },
+  {
+   "slug": "diplomuchastnikvserossolimpiada-1mestovregioneliteratura-stu",
+   "title": "Диплом за 1 место в регионе: литература",
+   "year": 2025,
+   "note": "Всероссийская олимпиада, региональный этап."
+  },
+  {
+   "slug": "diplomkomandypobeditelei-kraevoi-hakaton-student",
+   "title": "Диплом команды победителей краевого хакатона",
+   "year": 2025,
+   "note": "Командное соревнование по проектной работе."
+  },
+  {
+   "slug": "diplomza3mestokonferenc-student",
+   "title": "Диплом за 3 место на конференции",
+   "year": 2025,
+   "note": "Научно-практическая конференция студентов."
+  },
+  {
+   "slug": "diplom1mestovserosskonferencvekprofessionalov-student",
+   "title": "Диплом за 1 место: «XXI век - век профессионалов»",
+   "year": 2025,
+   "note": "Всероссийская научно-практическая конференция, тематический трек «Гуманитарные науки»."
+  },
+  {
+   "slug": "diplom1stepenpobedavserosskonferencvekprofessionalov-student",
+   "title": "Диплом I степени: «XXI век - век профессионалов»",
+   "year": 2025,
+   "note": "Всероссийская конференция с международным участием."
+  },
+  {
+   "slug": "diplomlaureatapremii-2-3-mestovserossii-skoi-premiistudentgo",
+   "title": "Диплом лауреата премии «Студент года»",
+   "year": 2024,
+   "note": "Всероссийская премия, призовое место."
+  },
+  {
+   "slug": "diplom1mestomezhdunarodnyi-molodezhkonferenrossiyamongoliya-",
+   "title": "Диплом за 1 место: конференция Россия - Монголия",
+   "year": 2024,
+   "note": "Международная молодёжная научно-практическая конференция, Чита, 11 октября 2024 года."
+  },
+  {
+   "slug": "sert-uchastnika-mezhdunarodnoi-konferencii-student",
+   "title": "Сертификат участника конференции Россия - Монголия",
+   "year": 2024,
+   "note": "Та же конференция, участие с докладом."
+  },
+  {
+   "slug": "diplompobedkonkursregionalnetapstudentgoda-student",
+   "title": "Диплом победителя регионального этапа «Студент года»",
+   "year": 2024,
+   "note": "Региональный этап всероссийской премии."
+  },
+  {
+   "slug": "diplom1mestonauchnpraktkonferencgodusemi-i-nauki-student",
+   "title": "Диплом за 1 место: конференция «Год семьи и науки»",
+   "year": 2024,
+   "note": "Научно-практическая конференция."
+  },
+  {
+   "slug": "gramotazasodei-stvievpodgotovkeprovedeniyuforuma-student",
+   "title": "Грамота за помощь в подготовке форума",
+   "year": 2024,
+   "note": "Организация молодёжного форума."
+  },
+  {
+   "slug": "blagodarnostzavyysokii-urovrofmasterstvai3mestovchempionate",
+   "title": "Благодарность за высокий уровень мастерства и 3 место в чемпионате",
+   "year": 2024,
+   "note": "Профессиональный чемпионат, призовое место."
+  },
+  {
+   "slug": "diplom1steepnivpedagogsleme-student",
+   "title": "Диплом I степени: педагогический слем",
+   "year": 2023,
+   "note": "Конкурсное выступление в составе группы."
+  },
+  {
+   "slug": "diplom1stepeniza1mestovolimppo-pedagogike-student",
+   "title": "Диплом I степени: олимпиада по педагогике",
+   "year": 2023,
+   "note": "Олимпиада Читинского педагогического колледжа, 8 ноября 2023 года."
+  },
+  {
+   "slug": "diplom1stepenikomande-student",
+   "title": "Диплом II степени: команда «ПедагОК», «Я-ПРОФИ»",
+   "year": 2023,
+   "note": "Межрегиональный командный онлайн-чемпионат, задание «ПрофКонсультация», 29-30 ноября 2023 года."
+  },
+  {
+   "slug": "diplom2stepenikomande-student",
+   "title": "Диплом II степени: команда «ПедагОК», «Я-ПРОФИ»",
+   "year": 2023,
+   "note": "Межрегиональный командный онлайн-чемпионат, 29-30 ноября 2023 года."
+  },
+  {
+   "slug": "diplom2stepenikomande-student-2",
+   "title": "Диплом II степени: команда «ПедагОК», «Я-ПРОФИ»",
+   "year": 2023,
+   "note": "Межрегиональный командный онлайн-чемпионат, 29-30 ноября 2023 года."
+  },
+  {
+   "slug": "diplom3stepenikomande-student",
+   "title": "Диплом III степени: общекомандный зачёт «Я-ПРОФИ»",
+   "year": 2023,
+   "note": "Межрегиональный командный онлайн-чемпионат, 29-30 ноября 2023 года."
+  },
+  {
+   "slug": "diplom3stepenikomande-student-2",
+   "title": "Диплом III степени: задание «ПрофПривет!», «Я-ПРОФИ»",
+   "year": 2023,
+   "note": "Межрегиональный командный онлайн-чемпионат, 29-30 ноября 2023 года."
+  },
+  {
+   "slug": "diplomstipendiata-gubernator-student",
+   "title": "Диплом стипендиата губернатора Забайкальского края",
+   "year": 2023,
+   "note": "Стипендия за успехи в учёбе и общественной работе."
+  },
+  {
+   "slug": "blagodarnostotiskrazapomoschvorganizi-provedeniyakinopokaza-",
+   "title": "Благодарность за помощь в проведении кинопоказа",
+   "year": 2023,
+   "note": "Молодёжный центр «Искра»."
+  },
+  {
+   "slug": "blagodarstvennoepismrotminobr-nepravilnovladimirovna-i-hozry",
+   "title": "Благодарственное письмо министерства образования края",
+   "year": 2023,
+   "note": "За достижения в конкурсах профессионального мастерства, приказ от 12 июля 2023 года."
+  },
+  {
+   "slug": "svidetelstvousvoilaprogrammuvozhatyi",
+   "title": "Свидетельство: программа подготовки вожатых",
+   "year": 2023,
+   "note": "Обучение по программе вожатого, работа в лагере."
+  },
+  {
+   "slug": "blagodarnostzabolshoi-vklad-student",
+   "title": "Благодарность за большой вклад в общее дело",
+   "year": 2023,
+   "note": "Отмечена общественная работа студента."
+  },
+  {
+   "slug": "gramota-prodvizhenietancstudiya-student",
+   "title": "Грамота: танцевальная студия «Продвижение»",
+   "year": 2023,
+   "note": "Творческое объединение, участие в выступлениях."
+  },
+  {
+   "slug": "diplom2mestorusskii-yazyk-student",
+   "title": "Диплом за 2 место: русский язык",
+   "year": 2022,
+   "note": "Олимпиада, региональный уровень."
+  },
+  {
+   "slug": "diplom3stepenirusskii-yazyk-student",
+   "title": "Диплом III степени: русский язык",
+   "year": 2022,
+   "note": "Олимпиада, региональный уровень."
+  },
+  {
+   "slug": "diplompobeditelya2mestorusskii-yazyk-student",
+   "title": "Диплом победителя, 2 место: русский язык",
+   "year": 2022,
+   "note": "XVI Всероссийская олимпиада «РОСТКОНКУРС», ноябрь 2022 года."
+  },
+  {
+   "slug": "diplomregpobed2mestovregionerusskii-yazyk-student",
+   "title": "Диплом за 2 место в регионе: русский язык",
+   "year": 2022,
+   "note": "Олимпиада, региональный этап."
+  },
+  {
+   "slug": "diplompobeditelya2stepenifestivalproektov-student",
+   "title": "Диплом II степени: фестиваль проектов",
+   "year": 2022,
+   "note": "Защита учебного проекта."
+  },
+  {
+   "slug": "diplompobe2mestomatematika-student",
+   "title": "Диплом за 2 место: математика",
+   "year": 2022,
+   "note": "Олимпиада, призовое место."
+  },
+  {
+   "slug": "diplomregpobed2mestopomatematike-student",
+   "title": "Диплом за 2 место в регионе: математика",
+   "year": 2022,
+   "note": "Олимпиада, региональный этап."
+  },
+  {
+   "slug": "diplompobed2mestoliteratury-student",
+   "title": "Диплом за 2 место: литература",
+   "year": 2022,
+   "note": "Олимпиада, призовое место."
+  },
+  {
+   "slug": "attestat9klassigtoznachokzolotoi",
+   "title": "Аттестат за 9 класс и золотой значок ГТО",
+   "year": 0,
+   "note": "Все оценки «отлично», приложен золотой значок ГТО."
+  }
+ ],
+ "leftover": []
+}
