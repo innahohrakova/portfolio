@@ -350,7 +350,7 @@ a { color: inherit; }
 .contact .section-sub { color: rgba(234,229,214,.78); }
 .contact-inner { display: grid; grid-template-columns: 1fr auto; gap: 44px; align-items: center; }
 .qr { background: #fff; padding: 14px; border-radius: 6px; text-align: center; }
-.qr img { width: 186px; height: 186px; }
+.qr img { width: 186px; height: auto; }
 .qr figcaption { font-size: 13.5px; font-style: italic; color: var(--muted); margin-top: 8px; }
 
 /* ---------- подвал ---------- */
