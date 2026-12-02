@@ -747,3 +747,42 @@ body {
   .law { grid-template-columns: 1fr; gap: 14px; }
   .law-preview { width: 92px; }
 }
+
+
+/* ---------- законы: два столбца ---------- */
+.law-list { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; border-top: 0; }
+.law {
+  display: grid; grid-template-columns: 92px 1fr; gap: 16px; align-items: start;
+  padding: 18px 18px 16px; border: 1px dashed var(--line); background: #fff;
+}
+.law-preview { width: 92px; transform: rotate(-1.2deg); }
+@media (max-width: 860px) { .law-list { grid-template-columns: 1fr; } }
+
+/* ---------- просмотр документа ---------- */
+.doc img { cursor: zoom-in; }
+html.lightbox-open { overflow: hidden; }
+.lightbox {
+  position: fixed; inset: 0; z-index: 200;
+  display: flex; align-items: center; justify-content: center;
+  padding: 22px; background: rgba(24, 30, 24, .82);
+  animation: lb-in .16s ease-out;
+}
+.lightbox[hidden] { display: none; }
+@keyframes lb-in { from { opacity: 0; } to { opacity: 1; } }
+.lightbox-inner {
+  position: relative; background: var(--paper);
+  border: 1px solid var(--line); border-radius: 6px;
+  padding: 16px 16px 18px; max-width: min(880px, 94vw); max-height: 92vh;
+  overflow: auto; box-shadow: 0 30px 60px -30px rgba(0,0,0,.8);
+}
+.lightbox-img { display: block; margin: 0 auto 14px; max-width: 100%; max-height: 66vh; background: #fff; }
+.lightbox-caption { border-top: 1px dashed var(--line); padding-top: 12px; }
+.lightbox-year { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 4px; }
+.lightbox-title { font-size: 21px; margin: 0 0 8px; }
+.lightbox-note { font-size: 16px; color: #3B3A32; margin: 0; max-width: 62ch; }
+.lightbox-close {
+  position: absolute; top: 6px; right: 10px;
+  width: 38px; height: 38px; border: 0; background: transparent;
+  font-family: inherit; font-size: 30px; line-height: 1; color: var(--muted); cursor: pointer;
+}
+.lightbox-close:hover { color: var(--accent); }
