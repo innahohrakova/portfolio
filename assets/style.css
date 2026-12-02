@@ -791,7 +791,7 @@ html.lightbox-open { overflow: hidden; }
 /* ---------- второй файл в главной карточке ---------- */
 .doc-key { position: relative; }
 .doc-extra {
-  position: absolute; right: 8px; top: 58px; width: 36%;
+  position: absolute; right: 6px; bottom: 76px; width: 30%;
   border: 3px solid #fff; background: #fff; z-index: 2;
   transform: rotate(4deg);
   box-shadow: 0 12px 22px -12px rgba(40, 30, 15, .75);
