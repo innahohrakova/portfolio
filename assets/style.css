@@ -775,7 +775,7 @@ html.lightbox-open { overflow: hidden; }
   padding: 16px 16px 18px; max-width: min(880px, 94vw); max-height: 92vh;
   overflow: auto; box-shadow: 0 30px 60px -30px rgba(0,0,0,.8);
 }
-.lightbox-img { display: block; margin: 0 auto 14px; max-width: 100%; max-height: 66vh; background: #fff; }
+.lightbox-img { display: block; margin: 0 auto 12px; max-width: 100%; max-height: 58vh; background: #fff; }
 .lightbox-caption { border-top: 1px dashed var(--line); padding-top: 12px; }
 .lightbox-year { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 4px; }
 .lightbox-title { font-size: 21px; margin: 0 0 8px; }
@@ -786,3 +786,21 @@ html.lightbox-open { overflow: hidden; }
   font-family: inherit; font-size: 30px; line-height: 1; color: var(--muted); cursor: pointer;
 }
 .lightbox-close:hover { color: var(--accent); }
+
+
+/* ---------- второй файл в главной карточке ---------- */
+.doc-key { position: relative; }
+.doc-extra {
+  position: absolute; right: 8px; top: 58px; width: 36%;
+  border: 3px solid #fff; background: #fff; z-index: 2;
+  transform: rotate(4deg);
+  box-shadow: 0 12px 22px -12px rgba(40, 30, 15, .75);
+}
+.doc-key:hover .doc-extra { transform: rotate(0deg); transition: transform .18s ease; }
+
+/* ---------- второй файл в просмотре ---------- */
+.lightbox-extra {
+  display: block; margin: 14px auto 0; max-width: 58%; max-height: 30vh;
+  background: #fff; border: 1px solid var(--line); padding: 6px;
+}
+.lightbox-extra[hidden] { display: none; }

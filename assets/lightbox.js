@@ -10,6 +10,7 @@
     '<div class="lightbox-inner">' +
       '<button class="lightbox-close" type="button" aria-label="Закрыть">×</button>' +
       '<img class="lightbox-img" alt="">' +
+      '<img class="lightbox-extra" alt="Второй документ" hidden>' +
       '<div class="lightbox-caption">' +
         '<p class="lightbox-year"></p>' +
         '<h3 class="lightbox-title"></h3>' +
@@ -19,6 +20,7 @@
   document.body.appendChild(overlay);
 
   var img = overlay.querySelector('.lightbox-img');
+  var extra = overlay.querySelector('.lightbox-extra');
   var year = overlay.querySelector('.lightbox-year');
   var title = overlay.querySelector('.lightbox-title');
   var note = overlay.querySelector('.lightbox-note');
@@ -30,6 +32,14 @@
     lastFocus = document.activeElement;
     img.src = source.getAttribute('src');
     img.alt = source.getAttribute('alt') || '';
+    var second = card.getAttribute('data-extra');
+    if (second) {
+      extra.src = second;
+      extra.hidden = false;
+    } else {
+      extra.hidden = true;
+      extra.removeAttribute('src');
+    }
     var y = card.getAttribute('data-year') || '';
     year.textContent = y ? y : '';
     title.textContent = card.getAttribute('data-title') || '';
